@@ -69,3 +69,9 @@ Consulte:
 O repositório é público. Credenciais e dados reais de pessoas nunca devem ser versionados.
 
 A publicação de Rules/índices no Firebase compartilhado é responsabilidade exclusiva do repositório canônico MillionsNest Hub. Rules locais são usadas somente em testes. O deploy do NestJourney verifica a policy real por leitura e fingerprint estrito antes de publicar Hosting, preservando rollback e os gates de autoridade/versão do Connect. O produtor durável de `followup.due` e sua revalidação de consentimento também residem no backend canônico Hub; a PWA não recebe HMAC nem cria uma segunda fila de envio.
+
+## Autoridade comercial MillionsNest — leitura obrigatória
+
+Antes de modificar preços, produtos, serviços, planos, promoções, vitrine, orçamento, checkout ou atendimento comercial, leia a [norma comercial permanente do Hub](https://github.com/prdanielcunha/millionsnest/blob/main/docs/ECOSYSTEM_COMMERCIAL_CATALOG_STANDARD.md). O Hub é autoridade de billing e entitlements. A Central Comercial dinâmica atual não integra NestJourney. Verifique o contrato vigente antes de mudar preço do software e preserve o caráter de cuidado pastoral, sem converter dados de membros ou jornadas em catálogo comercial.
+
+Não crie tabelas comerciais paralelas. Preserve contratos existentes, regras de segurança e release deste repositório; valide a fonte vigente e a paridade dos canais. Esta diretriz não autoriza novas cobranças ou mudanças de infraestrutura.

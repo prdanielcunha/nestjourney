@@ -47,3 +47,9 @@ Permanent rule: this standalone app must be usable from its own domain/PWA witho
 Google/Firebase authenticates identity only. MillionsNest canonical organization, membership, entitlement and RBAC data authorizes access. Never use client-provided organization IDs, local/session storage, e-mail, UID aliases or UI roles as authorization. Direct entry and Hub handoff must converge on the same authorization truth, support wrong-account recovery, multi-organization handling, safe return paths and PT/EN/ES.
 
 Current conformance: NestJourney supports native Google entry plus Hub handoff. Firestore Rules and canonical MillionsNest membership/product access remain the authorization boundary.
+
+## Autoridade comercial MillionsNest — leitura obrigatória
+
+Antes de modificar preços, produtos, serviços, planos, promoções, vitrine, orçamento, checkout ou atendimento comercial, leia a [norma comercial permanente do Hub](https://github.com/prdanielcunha/millionsnest/blob/main/docs/ECOSYSTEM_COMMERCIAL_CATALOG_STANDARD.md). O Hub é autoridade de billing e entitlements. A Central Comercial dinâmica atual não integra NestJourney. Verifique o contrato vigente antes de mudar preço do software e preserve o caráter de cuidado pastoral, sem converter dados de membros ou jornadas em catálogo comercial.
+
+Não crie tabelas comerciais paralelas. Preserve contratos existentes, regras de segurança e release deste repositório; valide a fonte vigente e a paridade dos canais. Esta diretriz não autoriza novas cobranças ou mudanças de infraestrutura.
