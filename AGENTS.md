@@ -1,5 +1,7 @@
 # Regras para agentes de código — NestJourney
 
+Para retomar o projeto, consulte [docs/HANDOFF.md](docs/HANDOFF.md). As regras existentes continuam canônicas.
+
 O NestJourney opera em **modo autônomo**. Leia e siga `docs/OPENCLAW_AUTONOMY.md` antes de executar trabalho relevante.
 
 ## Segurança e arquitetura
